@@ -1,0 +1,52 @@
+# macOS
+.DS_Store
+._*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+local.settings.json
+*.publishsettings
+*.parameters.json
+.azure/
+.aws/
+secrets/
+credentials.json
+
+# Build artifacts
+dist/
+build/
+*.zip
+*.tar.gz
+*.egg-info/
+
+# Infrastructure
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.plan
+
+# IDE
+.vscode/
+.idea/
+
+# Local resources
+resources/
+notes/
+*.log
